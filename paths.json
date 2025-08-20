@@ -1,7 +1,19 @@
 {
-  "mappings": [
-    "/content/pbakliwal/eds-crosswalk-source/:/",
-    "/content/pbakliwal/eds-crosswalk-source/metadata.json:/metadata.json",
-    "/content/pbakliwal/eds-crosswalk-source/redirects.json:/redirects.json"
-  ]
+    "mappings": [
+      "/content/TCHELKOW/e19e5a31-bce1-45a9-8f6b-a6bfe9d49387/:/",
+      "/content/TCHELKOW/e19e5a31-bce1-45a9-8f6b-a6bfe9d49387/configuration:/.helix/config.json",
+      "/content/TCHELKOW/e19e5a31-bce1-45a9-8f6b-a6bfe9d49387/metadata:/metadata.json",
+      "/content/TCHELKOW/e19e5a31-bce1-45a9-8f6b-a6bfe9d49387/configs:/configs.json",
+      "/content/TCHELKOW/e19e5a31-bce1-45a9-8f6b-a6bfe9d49387/configs-stage:/configs-stage.json",
+      "/content/TCHELKOW/e19e5a31-bce1-45a9-8f6b-a6bfe9d49387/configs-dev:/configs-dev.json",
+      "/content/TCHELKOW/e19e5a31-bce1-45a9-8f6b-a6bfe9d49387/redirects:/redirects.json",
+      "/content/TCHELKOW/e19e5a31-bce1-45a9-8f6b-a6bfe9d49387/placeholders:/placeholders.json",
+      "/content/TCHELKOW/e19e5a31-bce1-45a9-8f6b-a6bfe9d49387/products/recommended-products:/products/recommended-products.json",
+      "/content/TCHELKOW/e19e5a31-bce1-45a9-8f6b-a6bfe9d49387/enrichment/enrichment:/enrichment/enrichment.json",
+      "/content/TCHELKOW/e19e5a31-bce1-45a9-8f6b-a6bfe9d49387/images/products/:/images/products/"
+    ],
+    "includes": [
+      "/content/TCHELKOW/e19e5a31-bce1-45a9-8f6b-a6bfe9d49387",
+      "/content/dam/citisignal/images/products/"
+    ]
 }
